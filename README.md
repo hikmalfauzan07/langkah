@@ -7,7 +7,7 @@ tool, backend, atau database.
 
 ## Cara menjalankan
 
-1. Ekstrak atau clone folder `langkah-toko-sepatu`.
+1. Gunakan folder `tugas_uas` sebagai root project.
 2. Buka `index.html` dengan Chrome, Edge, Firefox, atau Safari modern.
 3. Sambungkan internet saat pertama membuka halaman agar font Hanken Grotesk
    dan jQuery 3.7.1 dari CDN termuat. Jika jQuery gagal dimuat, pencarian dan
@@ -22,7 +22,7 @@ mengulang pengujian dari keadaan kosong, buka DevTools lalu jalankan
 ## Struktur file
 
 ```
-langkah-toko-sepatu/
+tugas_uas/
   index.html          Beranda: hero, kategori, produk baru, promo
   katalog.html        Katalog: filter, pencarian, urutan, pagination
   produk.html         Detail produk, membaca ?id= dari URL
@@ -285,14 +285,14 @@ foto asli tanpa mengubah HTML maupun JavaScript.
 
 ## Deploy ke GitHub Pages
 
-1. Buat repository baru di GitHub, misalnya `langkah-toko-sepatu`.
-2. Unggah seluruh isi folder ke branch `main`. Pastikan `index.html` berada di
-   root repository.
+1. Gunakan repository GitHub `langkah`.
+2. Unggah seluruh isi folder `tugas_uas` ke branch `main`. Pastikan `index.html`
+   berada di root repository.
 3. Buka **Settings** -> **Pages**.
 4. Pada **Build and deployment**, pilih **Deploy from a branch**.
 5. Pilih branch `main`, folder **/ (root)**, lalu klik **Save**.
-6. Tunggu beberapa saat. URL akan muncul dalam bentuk
-   `https://username.github.io/langkah-toko-sepatu/`.
+6. Tunggu beberapa saat. URL akan muncul di
+   `https://hikmalfauzan07.github.io/langkah/`.
 
 ## Catatan teknis
 

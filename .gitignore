@@ -1,8 +1,22 @@
-# Abaikan semua isi folder utama
-/*
+# Dependencies
+node_modules/
 
-# Izinkan file gitignore
-!/.gitignore
+# Environment
+.env
+.env.*
 
-# Izinkan folder project LANGKAH
-!/langkah-toko-sepatu/
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
