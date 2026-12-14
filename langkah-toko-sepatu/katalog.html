@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog sepatu - Langkah</title>
+  <meta name="description" content="Jelajahi katalog sepatu Langkah untuk Men, Women, dan Kids. Filter berdasarkan ukuran, warna, kategori, dan harga.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="katalog">
+  <div id="siteHeader"></div>
+
+  <main class="catalog-page" id="katalogTop">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span aria-hidden="true">/</span>
+        <span id="crumbSekarang">Semua sepatu</span>
+      </nav>
+
+      <div class="catalog-head">
+        <div>
+          <h1 id="katalogTitle">Semua sepatu</h1>
+        </div>
+        <a class="catalog-help" href="produk.html?id=1">Panduan ukuran</a>
+      </div>
+
+      <div class="catalog-layout">
+        <aside class="filter-panel" id="filterPanel" aria-label="Filter produk">
+          <div class="filter-head">
+            <h2>Filter</h2>
+            <button class="icon-btn filter-close" id="closeFilter" type="button" aria-label="Tutup filter"></button>
+          </div>
+
+          <div class="filter-scroll">
+            <section class="filter-group">
+              <h3>Kategori</h3>
+              <div class="check-list" id="filterKategori"></div>
+            </section>
+
+            <section class="filter-group">
+              <h3>Ukuran</h3>
+              <div class="size-grid" id="filterUkuran"></div>
+            </section>
+
+            <section class="filter-group">
+              <h3>Warna</h3>
+              <div class="color-list" id="filterWarna"></div>
+            </section>
+
+            <section class="filter-group">
+              <h3>Harga</h3>
+              <div class="price-values">
+                <span id="hargaMinLabel">Rp159.000</span>
+                <span id="hargaMaxLabel">Rp649.000</span>
+              </div>
+              <div class="range-box">
+                <div class="range-track"></div>
+                <div class="range-fill" id="hargaFill"></div>
+                <label class="sr-only" for="hargaMin">Harga minimum</label>
+                <input type="range" id="hargaMin" min="159000" max="649000" step="10000" value="159000">
+                <label class="sr-only" for="hargaMax">Harga maksimum</label>
+                <input type="range" id="hargaMax" min="159000" max="649000" step="10000" value="649000">
+              </div>
+            </section>
+
+            <section class="filter-group">
+              <label class="switch-row">
+                <input type="checkbox" id="filterSale">
+                <span class="switch"></span>
+                <span>Hanya yang diskon</span>
+              </label>
+            </section>
+          </div>
+
+          <div class="filter-foot">
+            <button class="btn btn-outline btn-sm" id="resetFilter" type="button">Hapus semua</button>
+            <button class="btn btn-dark btn-sm" id="applyFilter" type="button">Terapkan</button>
+          </div>
+        </aside>
+
+        <div class="filter-overlay" id="filterOverlay" hidden></div>
+
+        <section class="catalog-content" aria-label="Daftar produk">
+          <div class="catalog-toolbar">
+            <div class="catalog-count-wrap">
+              <span id="katalogInfo">Menunjukkan <strong>0</strong> hasil pencarian</span>
+            </div>
+            <div class="toolbar-actions">
+              <button class="btn btn-outline btn-sm filter-toggle" id="btnFilter" type="button">Filter</button>
+              <label class="sort-field" for="urutkan">
+                <span>Urutkan</span>
+                <select id="urutkan">
+                  <option value="default">Pilihan editor</option>
+                  <option value="termurah">Harga termurah</option>
+                  <option value="termahal">Harga termahal</option>
+                  <option value="nama">Nama A-Z</option>
+                  <option value="diskon">Diskon terbesar</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="catalog-search">
+            <label class="sr-only" for="cariKatalog">Cari di katalog</label>
+            <input type="search" id="cariKatalog" placeholder="Cari nama, merek, atau warna" autocomplete="off">
+          </div>
+
+          <div class="chip-wrap" id="chipWrap"></div>
+          <div class="product-grid catalog-grid" id="gridProduk"></div>
+          <nav class="pagination" id="pagination" aria-label="Navigasi halaman katalog"></nav>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

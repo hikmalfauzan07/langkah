@@ -1,0 +1,8 @@
+# Abaikan semua isi folder utama
+/*
+
+# Izinkan file gitignore
+!/.gitignore
+
+# Izinkan folder project LANGKAH
+!/langkah-toko-sepatu/
